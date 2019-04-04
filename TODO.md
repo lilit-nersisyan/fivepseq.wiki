@@ -4,6 +4,7 @@
 - frame-shifts 
 - scatter plots for amino acids 
 - filter by strand
+- gene-set filter
 
 ## Plot
 - Export higher quality png (currently only possible with increasing figure size)
