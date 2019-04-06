@@ -14,9 +14,9 @@
 # bugs
 - BUG: SVG frame barplots are empty
 
-## Resolved issues 
-# Count 
+# Resolved issues 
+## Count 
 - filter by strand (0.1.5)
 
-# Plot 
+## Plot 
 - Remove asterisk if no title is provided (0.1.5) 
