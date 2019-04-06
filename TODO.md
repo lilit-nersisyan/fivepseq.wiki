@@ -5,6 +5,7 @@
 - frame-shifts 
 - scatter plots for amino acids 
 - gene-set filter
+- move canonical filtering to counts not to plotting
 
 ## Plot
 - Plot multiple directories only (plotting single directories is redundant and useless) - **CURRENT**
