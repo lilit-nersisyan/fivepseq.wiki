@@ -7,6 +7,7 @@
 - gene-set filter
 
 ## Plot
+- Plot multiple directories only (plotting single directories is redundant and useless) - **CURRENT**
 - Export higher quality png (currently only possible with increasing figure size)
 - If there are more than 8 samples, plot them on separate html canvases
 - Exclude outliers **CURRENT**
