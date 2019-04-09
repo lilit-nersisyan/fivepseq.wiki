@@ -9,8 +9,7 @@
 
 ## Plot
 - Export higher quality png (currently only possible with increasing figure size)
-- If there are more than 8 samples, plot them on separate html canvases
-- Exclude outliers **CURRENT**
+- If there are more than 8 samples, plot them on separate html canvases **CURRENT**
 
 # bugs
 - BUG: SVG frame barplots are empty
@@ -18,6 +17,7 @@
 # Resolved issues 
 ## Count 
 - filter by strand (0.1.5)
+- Exclude outliers (0.2.0)
 
 ## Plot 
 - Plot multiple directories only (plotting single directories is redundant and useless) (0.1.5)
