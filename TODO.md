@@ -3,13 +3,14 @@
 ## Count
 - take multiple genomes as input 
 - frame-shifts 
-- scatter plots for amino acids 
-- gene-set filter
+- gene-set filter **CURRENT**
 - move canonical filtering to counts not to plotting
 
 ## Plot
 - Export higher quality png (currently only possible with increasing figure size)
 - Plot groups separately based on user-supplied data sheet
+- Supplementary figures: codon heatmaps with +6 distance
+- Supplementary figures: scatter plots for amino acids 
 
 # bugs
 - BUG: SVG frame barplots are empty
