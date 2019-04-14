@@ -1,6 +1,7 @@
 # Features
 
 ## Count
+- soft mask: remove case-sensitivity from codon check? 
 - take multiple genomes as input 
 - frame-shifts 
 - gene-set filter **CURRENT**
