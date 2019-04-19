@@ -6,9 +6,8 @@
 - move canonical filtering to counts not to plotting
 
 ## Plot
-- Scale scatter plots - **CURRENT**
 - Export higher quality png (currently only possible with increasing figure size)
-- Supplementary figures: codon heatmaps with +6 distance
+- Supplementary figures: codon heatmaps with +6 distance **CURRENT**
 - Supplementary figures: scatter plots for amino acids 
 
 # bugs
@@ -17,12 +16,14 @@
 # Resolved issues 
 
 ## Count 
+
 - filter by strand (0.1.5)
 - Exclude outliers (0.2.0)
 - gene-set filter (0.2.1)
 
 ## Plot 
 
+- Scale scatter plots (0.2.2)
 - Plots not more than 8 samples (0.2.0)
 - Plot multiple directories only (plotting single directories is redundant and useless) (0.1.5)
 - Remove asterisk if no title is provided (0.1.5) 
