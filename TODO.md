@@ -7,7 +7,6 @@
 
 ## Plot
 - Export higher quality png (currently only possible with increasing figure size)
-- Supplementary figures: codon heatmaps with +6 distance **CURRENT**
 - Supplementary figures: scatter plots for amino acids 
 
 # bugs
@@ -22,7 +21,7 @@
 - gene-set filter (0.2.1)
 
 ## Plot 
-
+- Supplementary figures: codon heatmaps with +6 distance (0.3.0)
 - Scale scatter plots (0.2.2)
 - Plots not more than 8 samples (0.2.0)
 - Plot multiple directories only (plotting single directories is redundant and useless) (0.1.5)
