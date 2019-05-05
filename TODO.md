@@ -1,7 +1,7 @@
 # Features
 
 ## Count
-- soft mask: remove case-sensitivity from codon check? 
+- soft mask: remove case-sensitivity from codon check? **CURRENT**
 - frame-shifts 
 - move canonical filtering to counts not to plotting
 - use translation table information from gff (e.g. transl_table=11) for proper amino acid translation
