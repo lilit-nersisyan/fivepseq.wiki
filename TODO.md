@@ -8,7 +8,6 @@
 
 ## Plot
 - Export higher quality png (currently only possible with increasing figure size)
-- Supplementary figures: scatter plots for amino acids 
 
 # bugs
 - BUG: SVG frame barplots are empty
@@ -22,6 +21,7 @@
 - gene-set filter (0.2.1)
 
 ## Plot 
+- Supplementary figures: scatter plots for amino acids (0.3.1)
 - Supplementary figures: codon heatmaps with +6 distance (0.3.0)
 - Scale scatter plots (0.2.2)
 - Plots not more than 8 samples (0.2.0)
