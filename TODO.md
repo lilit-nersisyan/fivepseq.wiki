@@ -8,7 +8,8 @@
 
 ## Plot
 - Draw legend on top of the figures, not on them.
-- Mention fivepseq version on the plots
+- Change frame barplot names
+- Mention fivepseq version on the plots; please cite us  
 - Export higher quality png (currently only possible with increasing figure size)
 
 # bugs
