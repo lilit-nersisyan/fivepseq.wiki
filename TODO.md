@@ -1,6 +1,7 @@
 # Features
 
 ## Count
+- single log file
 - soft mask: remove case-sensitivity from codon check? **CURRENT**
 - frame-shifts 
 - move canonical filtering to counts not to plotting
