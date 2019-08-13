@@ -1,6 +1,7 @@
 # Features
 
 ## Count
+- option for extended upstream regions?
 - single log file
 - soft mask: remove case-sensitivity from codon check? **CURRENT**
 - frame-shifts 
