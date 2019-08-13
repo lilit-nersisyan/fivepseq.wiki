@@ -8,8 +8,8 @@
 - use translation table information from gff (e.g. transl_table=11) for proper amino acid translation
 
 ## Plot
+- Triangle plots out of range for low-count samples.
 - Draw legend on top of the figures, not on them.
-- Change frame barplot names (DONE - NEEDS CHECK)
 - Mention fivepseq version on the plots; please cite us  
 - Export higher quality png (currently only possible with increasing figure size)
 
@@ -25,6 +25,7 @@
 - gene-set filter (0.2.1)
 
 ## Plot 
+- Change frame barplot names (0.1.5)
 - Supplementary figures: scatter plots for amino acids (0.3.1)
 - Supplementary figures: codon heatmaps with +6 distance (0.3.0)
 - Scale scatter plots (0.2.2)
