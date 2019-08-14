@@ -1,7 +1,8 @@
 # Features
 
 ## Count
-- option for extended upstream regions?
+- combining replicates by taking average
+- check span_size option
 - single log file
 - soft mask: remove case-sensitivity from codon check? **CURRENT**
 - frame-shifts 
