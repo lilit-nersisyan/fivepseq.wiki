@@ -10,6 +10,7 @@
 - use translation table information from gff (e.g. transl_table=11) for proper amino acid translation
 
 ## Plot
+- Transparent points in triangle plot. 
 - Triangle plots out of range for low-count samples.
 - Draw legend on top of the figures, not on them.
 - Mention fivepseq version on the plots; please cite us  
