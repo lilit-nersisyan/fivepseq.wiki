@@ -10,6 +10,7 @@
 - use translation table information from gff (e.g. transl_table=11) for proper amino acid translation
 
 ## Plot
+- Scaled AA heatmaps for combined samples. 
 - Scale fft signal plots.
 - Transparent points in triangle plot. 
 - Triangle plots out of range for low-count samples.
