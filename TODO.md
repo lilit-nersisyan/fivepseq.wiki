@@ -1,6 +1,7 @@
 # Features
 
 ## Count
+- binomial test for frames
 - combining replicates by taking average
 - check span_size option
 - single log file
