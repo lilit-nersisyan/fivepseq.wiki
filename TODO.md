@@ -11,9 +11,9 @@
 - use translation table information from gff (e.g. transl_table=11) for proper amino acid translation
 
 ## Plot
+- Frame names. 
 - Scaled AA heatmaps for combined samples. 
 - Scale fft signal plots.
-- Transparent points in triangle plot. 
 - Triangle plots out of range for low-count samples.
 - Draw legend on top of the figures, not on them.
 - Mention fivepseq version on the plots; please cite us  
@@ -25,12 +25,13 @@
 # Resolved issues 
 
 ## Count 
-
+- outlier detection options: constant threshold or probability (0.2.0)
 - filter by strand (0.1.5)
 - Exclude outliers (0.2.0)
 - gene-set filter (0.2.1)
 
 ## Plot 
+- Transparent points in triangle plot (0.2.0). 
 - Change frame barplot names (0.1.5)
 - Supplementary figures: scatter plots for amino acids (0.3.1)
 - Supplementary figures: codon heatmaps with +6 distance (0.3.0)
