@@ -31,6 +31,7 @@
 - gene-set filter (0.2.1)
 
 ## Plot 
+- Hover annotation and frame names adjusted (0.2.0). 
 - Transparent points in triangle plot (0.2.0). 
 - Change frame barplot names (0.1.5)
 - Supplementary figures: scatter plots for amino acids (0.3.1)
