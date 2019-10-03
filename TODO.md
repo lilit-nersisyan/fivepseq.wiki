@@ -1,5 +1,8 @@
 # Features
 
+## Setup
+- install phantomjs automatically (conda install phantomjs selenium pillow)
+
 ## Count
 - binomial test for frames
 - combining replicates by taking average
