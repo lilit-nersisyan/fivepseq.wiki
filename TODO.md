@@ -4,22 +4,15 @@
 - install phantomjs automatically (conda install phantomjs selenium pillow)
 
 ## Count
+- single log file **NEXT**
 - binomial test for frames
-- combining replicates by taking average
-- check span_size option
-- single log file
-- soft mask: remove case-sensitivity from codon check? **CURRENT**
 - frame-shifts 
-- move canonical filtering to counts not to plotting
 - use translation table information from gff (e.g. transl_table=11) for proper amino acid translation
 
 ## Plot
-- Frame names. 
-- Scaled AA heatmaps for combined samples. 
-- Scale fft signal plots.
-- Triangle plots out of range for low-count samples.
-- Draw legend on top of the figures, not on them.
-- Mention fivepseq version on the plots; please cite us  
+- y-axis label for frame barplots **CURRENT**
+- Generate entry page of contents and general info on the input **NEXT**
+- Mention fivepseq version on the plots; please cite us  **NEXT**
 - Export higher quality png (currently only possible with increasing figure size)
 
 # bugs
@@ -32,8 +25,12 @@
 - filter by strand (0.1.5)
 - Exclude outliers (0.2.0)
 - gene-set filter (0.2.1)
+- soft mask: remove case-sensitivity from codon check
 
 ## Plot 
+- combining replicates by taking average (0.4.0)
+- Draw legend on top of the figures, not on them.
+- Triangle plots out of range for low-count samples.
 - Hover annotation and frame names adjusted (0.2.0). 
 - Transparent points in triangle plot (0.2.0). 
 - Change frame barplot names (0.1.5)
