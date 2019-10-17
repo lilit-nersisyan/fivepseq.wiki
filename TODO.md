@@ -4,13 +4,12 @@
 - install phantomjs automatically (conda install phantomjs selenium pillow)
 
 ## Count
-- single log file **NEXT**
+- single log file **CURRENT**
 - binomial test for frames
 - frame-shifts 
 - use translation table information from gff (e.g. transl_table=11) for proper amino acid translation
 
 ## Plot
-- y-axis label for frame barplots **CURRENT**
 - Generate entry page of contents and general info on the input **NEXT**
 - Mention fivepseq version on the plots; please cite us  **NEXT**
 - Export higher quality png (currently only possible with increasing figure size)
@@ -28,6 +27,7 @@
 - soft mask: remove case-sensitivity from codon check
 
 ## Plot 
+- y-axis label for frame barplots (0.4.2)
 - combining replicates by taking average (0.4.0)
 - Draw legend on top of the figures, not on them.
 - Triangle plots out of range for low-count samples.
