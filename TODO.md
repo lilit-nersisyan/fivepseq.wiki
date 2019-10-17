@@ -4,13 +4,12 @@
 - install phantomjs automatically (conda install phantomjs selenium pillow)
 
 ## Count
-- single log file **CURRENT**
 - binomial test for frames
 - frame-shifts 
 - use translation table information from gff (e.g. transl_table=11) for proper amino acid translation
 
 ## Plot
-- Generate entry page of contents and general info on the input **NEXT**
+- Generate entry page of contents and general info on the input **CURRENT**
 - Mention fivepseq version on the plots; please cite us  **NEXT**
 - Export higher quality png (currently only possible with increasing figure size)
 
@@ -20,6 +19,7 @@
 # Resolved issues 
 
 ## Count 
+- single log file (0.5.0)
 - outlier detection options: constant threshold or probability (0.2.0)
 - filter by strand (0.1.5)
 - Exclude outliers (0.2.0)
