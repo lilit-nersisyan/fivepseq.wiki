@@ -15,7 +15,6 @@
 
 
 # Resolved issues 
-- install phantomjs automatically (conda install phantomjs selenium pillow) - won't resolve
 
 ## Count 
 - single log file (0.5.0)
@@ -44,5 +43,6 @@
 - Remove asterisk if no title is provided (0.1.5) 
 
 # Suspended issues 
+- install phantomjs automatically (conda install phantomjs selenium pillow) - won't resolve
 - take multiple genomes as input - is resolved with bash for now
-- Plot groups separately based on user-supplied data sheet - explicitely supply different groups for now (max num of samples: 8) 
+- Plot groups separately based on user-supplied data sheet - explicitely supply different groups for now (max num of samples: 12) 
