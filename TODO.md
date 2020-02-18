@@ -10,7 +10,9 @@
 - Export higher quality png (currently only possible with increasing figure size)
 
 # bugs
+- codon linecharts do not display correct raw counts
 - BUG: SVG frame barplots are empty
+
 
 # Resolved issues 
 - install phantomjs automatically (conda install phantomjs selenium pillow) - won't resolve
