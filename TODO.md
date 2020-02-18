@@ -1,21 +1,19 @@
 # Features
 
-## Setup
-- install phantomjs automatically (conda install phantomjs selenium pillow)
-
 ## Count
 - binomial test for frames
 - frame-shifts 
 - use translation table information from gff (e.g. transl_table=11) for proper amino acid translation
 
 ## Plot
-- Forbid shuffling samples. 
+- Change the html name of the main report (yest_test now)
 - Export higher quality png (currently only possible with increasing figure size)
 
 # bugs
 - BUG: SVG frame barplots are empty
 
 # Resolved issues 
+- install phantomjs automatically (conda install phantomjs selenium pillow) - won't resolve
 
 ## Count 
 - single log file (0.5.0)
@@ -26,6 +24,7 @@
 - soft mask: remove case-sensitivity from codon check
 
 ## Plot
+- Forbid shuffling samples. It's alphabetical (1.0b0)
 - Mention fivepseq version on the plots; please cite us (0.6.0)
 - Generate entry page of contents and general info on the input (0.6.0)
 - y-axis label for frame barplots (0.4.2)
