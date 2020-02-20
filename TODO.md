@@ -10,6 +10,7 @@
 - Export higher quality png (currently only possible with increasing figure size)
 
 # bugs
+- genesets not working in python 3. Reason: has_key is not a function for dictionaries (replace with 'keyname' in dictionary)
 - codon linecharts do not display correct raw counts
 - BUG: SVG frame barplots are empty
 
