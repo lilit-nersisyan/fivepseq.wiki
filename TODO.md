@@ -1,23 +1,33 @@
+v1.0b2 
+
+- dynamic title for html documents
+- genesets not working in python 3. Reason: has_key is not a function for dictionaries (replace with 'keyname' in dictionary)
+- replaced time.clock() with time.time()
+- codon line chart raw count bug fixed
+- frame barplots displaying maximum p-value 
+
+#v1.0b2 TODO 
+- rerun with new version and change the frame barplot image in the _static/global_frame_preference.png 
+
 # Features
 
 ## Count
+- exclude 17 nucleotides from termination and start for codon-relative pauses. 
 - binomial test for frames
 - frame-shifts 
 - use translation table information from gff (e.g. transl_table=11) for proper amino acid translation
 
 ## Plot
-- Change the html name of the main report (yest_test now)
 - Export higher quality png (currently only possible with increasing figure size)
 
 # bugs
-- genesets not working in python 3. Reason: has_key is not a function for dictionaries (replace with 'keyname' in dictionary)
-- codon linecharts do not display correct raw counts
 - BUG: SVG frame barplots are empty
 
 
 # Resolved issues 
 
 ## Count 
+- genesets not working in python 3. Reason: has_key is not a function for dictionaries (replace with 'keyname' in dictionary) (1.0b2)
 - single log file (0.5.0)
 - outlier detection options: constant threshold or probability (0.2.0)
 - filter by strand (0.1.5)
@@ -26,6 +36,8 @@
 - soft mask: remove case-sensitivity from codon check
 
 ## Plot
+- codon linecharts do not display correct raw counts (1.0b2)
+- Change the html name of the main report (yest_test now) (1.0b2)
 - Forbid shuffling samples. It's alphabetical (1.0b0)
 - Mention fivepseq version on the plots; please cite us (0.6.0)
 - Generate entry page of contents and general info on the input (0.6.0)
