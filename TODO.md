@@ -1,20 +1,11 @@
-v1.0b2 
+1.0b3 
+- exclude 20 nucleotides from termination and start for codon-relative pauses. 
 
-- dynamic title for html documents
-- genesets not working in python 3. Reason: has_key is not a function for dictionaries (replace with 'keyname' in dictionary)
-- replaced time.clock() with time.time()
-- codon line chart raw count bug fixed
-- frame barplots displaying maximum p-value 
-- compute peak p-values for meta-counts based on Poisson distribution
-
-#v1.0b2 TODO 
-- rerun with new version and change the frame barplot image in the _static/global_frame_preference.png 
-- write documentation for peaks and p-values
 
 # Features
 
 ## Count
-- exclude 17 nucleotides from termination and start for codon-relative pauses. 
+
 - binomial test for frames
 - frame-shifts 
 - use translation table information from gff (e.g. transl_table=11) for proper amino acid translation
