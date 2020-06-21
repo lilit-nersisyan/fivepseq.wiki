@@ -11,7 +11,6 @@
 - use translation table information from gff (e.g. transl_table=11) for proper amino acid translation
 
 ## Plot
-- Export higher quality png (currently only possible with increasing figure size)
 
 # bugs
 - BUG: SVG frame barplots are empty
